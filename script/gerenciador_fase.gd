@@ -43,6 +43,10 @@ func _process(delta: float) -> void:
 	if _tempo_decorrido_segundos >= _fase.duracao_segundos:
 		_encerrar()
 		return
+	var margem_lateral := _margem_lateral_para(onda.tipo_inimigo)
+	for posicao in Formacoes.calcular_posicoes(onda, margem_lateral):
+		spawn_solicitado.emit(onda.tipo_inimigo, posicao)
+
 
 	_segundos_ate_o_proximo -= delta
 	if _segundos_ate_o_proximo <= 0.0:

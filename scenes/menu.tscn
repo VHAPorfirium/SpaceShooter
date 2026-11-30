@@ -16,17 +16,17 @@ logo = ExtResource("4_logo")
 
 [node name="Fundo" type="TextureRect" parent="." unique_id=1112223334]
 layout_mode = 0
-expand_mode = 1
 mouse_filter = 2
+expand_mode = 1
 
 [node name="FundoEstrelado" type="Node2D" parent="." unique_id=356468133]
 script = ExtResource("2_fundo")
 
 [node name="Logo" type="TextureRect" parent="." unique_id=1445556667]
 layout_mode = 0
+mouse_filter = 2
 expand_mode = 1
 stretch_mode = 5
-mouse_filter = 2
 
 [node name="Titulo1" type="Label" parent="." unique_id=493660128]
 layout_mode = 0
